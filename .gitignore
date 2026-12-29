@@ -1,2 +1,10 @@
+# Arquivo .gitignore: mantém dependências, build, segredos e artefatos locais fora do controle de versão.
+node_modules/
+dist/
+coverage/
 .env
-node_modules
+.env.local
+.env.*.local
+*.log
+.DS_Store
+.vitest/
